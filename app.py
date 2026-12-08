@@ -1,5 +1,8 @@
-def welcome():
-    return "Hello! My second CI/CD pipeline."
 
-if __name__ == "__main__":
-    print(welcome())
+from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get("/")
+def welcome():
+    return {"message": "Hello! My second CI/CD pipeline."}
